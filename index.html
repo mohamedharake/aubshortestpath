@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AUB Shortest Path Finder</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+</head>
+<body>
+
+<h1>AUB Shortest Path Finder</h1>
+
+<div class="controls">
+  <input id="start" placeholder="Start building (e.g. College Hall)">
+  <input id="end" placeholder="End building (e.g. OSB)">
+  <button onclick="findPath()">Find Path</button>
+</div>
+
+<p id="error"></p>
+
+<div id="map"></div>
+
+<footer>By Mohamad El Harake</footer>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
